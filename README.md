@@ -2,6 +2,8 @@
 
 # Hello, world! I'm Jack Kang 👋
 
+[中文版](README.zh-CN.md)
+
 Software architect — cloud SaaS, oilfield acquisition systems, and in recent years LLM agents and synthetic biology.
 
 👉 For my full introduction, project stories and posts, please take a look at my personal site: **[kang-jack.github.io](https://kang-jack.github.io)** — About Me, Posts, and Pinned Projects are all there. This GitHub profile is the short version; the site is the complete one.
