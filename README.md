@@ -1,14 +1,10 @@
+![Happy New Year 2027](happy-new-year-2027-beijing.png)
+
 # Hello, world! I'm Jack Kang 👋
 
-Software architect with 10+ years of experience in oilfield service software:
+Software architect — cloud SaaS, oilfield acquisition systems, and in recent years LLM agents and synthetic biology.
 
-- 5 years working on a cloud-based (Azure and GCP) new-generation oilfield service SaaS project
-- Over 5 years' expertise in large-system architecture development of an oilfield acquisition system framework platform
-- Co-inventor of United States Patent Application Publication [US20250315656A1](https://patents.google.com/patent/US20250315656A1)
-- Microsoft Azure-certified Developer and DevOps Engineer
-- In recent years, focused on building agents based on large language models and synthetic biology
-
-🌐 Personal site: [kang-jack.github.io](https://kang-jack.github.io)
+👉 For my full introduction, project stories and posts, please take a look at my personal site: **[kang-jack.github.io](https://kang-jack.github.io)** — About Me, Posts, and Pinned Projects are all there. This GitHub profile is the short version; the site is the complete one.
 
 ## What I share here
 
@@ -23,8 +19,3 @@ After cleaning up my past projects, I share and publish them here, together with
 
 .NET · C# · Angular · TypeScript · RxJS · Python · Apache Spark · Azure · GCP · Azure DevOps · Arduino · Raspberry Pi · ESP8266
 
----
-
-<div style="background:#e8f4fd;border-radius:6px;padding:12px 16px;margin:12px 0">
-你好，我是 Jack Kang，一名软件架构师，拥有 10 年以上油田服务软件经验：5 年 Azure/GCP 云端新一代油田服务 SaaS 项目，5 年以上油田采集系统框架平台的大型系统架构经验，美国专利申请 US20250315656A1 的共同发明人，微软 Azure 认证开发人员和 DevOps 工程师。近年来专注于基于大语言模型的智能体和合成生物学。我在这里分享日常工作与学习中提取的知识（如 BME 双语知识库）、来自摄影与锻炼兴趣的工具、Arduino 与树莓派 IoT 家庭实验室项目，以及给孩子们的乐高 IoT 玩具。如果对你有帮助，欢迎拿去使用。
-</div>
